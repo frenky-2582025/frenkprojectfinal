@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frenky | Website Pribadi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 text-stone-700 flex flex-col min-h-screen">
+
+    <header class="bg-white border-b border-stone-200">
+        <div class="max-w-5xl mx-auto px-4 py-4 flex justify-between items-center">
+            
+            <nav class="hidden md:flex space-x-6">
+                <a href="index.html" class="text-teal-700 font-semibold transition">Beranda</a>
+                <a href="about.html" class="text-stone-600 hover:text-teal-700 transition">Tentang Saya</a>
+                <a href="portfolio.html" class="text-stone-600 hover:text-teal-700 transition">Portofolio</a>
+                <a href="grade.html" class="text-stone-600 hover:text-teal-700 transition">Hitung Nilai</a>
+                <a href="registration.html" class="text-stone-600 hover:text-teal-700 transition">Pendaftaran</a>
+            </nav>
+
+            <button id="mobile-menu-btn" class="md:hidden text-stone-600" aria-label="Toggle Menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-stone-200 px-4 py-3 space-y-2">
+            <a href="index.html" class="block text-teal-700 font-semibold">Beranda</a>
+            <a href="about.html" class="block text-stone-600">Tentang Saya</a>
+            <a href="portfolio.html" class="block text-stone-600">Portofolio</a>
+            <a href="grade.html" class="block text-stone-600">Hitung Nilai</a>
+            <a href="registration.html" class="block text-stone-600">Pendaftaran</a>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <section class="max-w-5xl mx-auto px-4 py-14 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div class="space-y-4">
+                
+                <h1 class="text-3xl sm:text-4xl font-bold text-stone-800">
+                    <span class="text-teal-700">Frenky Jul Prima Jaya Waruwu</span>
+                </h1>
+                <p class="text-stone-600 leading-relaxed">
+                    saya frenky jurusan sistem informasi, dulu saya pernah menjadi maintenance di unai selama kurang lebih 1 tahun. dulu juga waktu sma saya pernah mencari uang dengan menjual jasa poster saya di internet dengan 
+                    memakai akun teman saya. dari sini saya belajar untuk mencari uang bukanlah hal yang gampang, dan saya punya minimum gaji minimal 6.000.000
+                </p>
+                <div class="flex flex-wrap gap-3 pt-2">
+                    <a href="portfolio.html" class="bg-teal-700 text-white px-5 py-2.5 rounded-lg hover:bg-teal-800 transition">
+                        lihat hasil kerja
+                    </a>
+                    <a href="about.html" class="bg-white text-stone-700 border border-stone-300 px-5 py-2.5 rounded-lg hover:bg-stone-100 transition">
+                        About me
+                    </a>
+                </div>
+            </div>
+
+            <div class="flex justify-center">
+                <img src="assets/images/foto-frenk.jpeg" alt="Foto Profil Frenk" class="w-64 h-64 rounded-lg object-cover shadow-sm border-4 border-white">
+            </div>
+        </section>
+
+        <section class="bg-stone-100 py-14 border-t border-stone-200">
+            <div class="max-w-5xl mx-auto px-4">
+                <h2 class="text-2xl font-bold text-stone-800 mb-6 text-center">Fokus kareir saya</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="p-5 bg-white rounded-lg border border-stone-200">
+                        <h3 class="text-lg font-bold text-teal-700 mb-2">Jasa iklan poster</h3>
+                        <p class="text-stone-600 text-sm">waktu sma saya pernah menjual jasa saya dengan membuat poster di internet dengan meggunakan akun teman saya di plaftorm instagram. itu adalah waktu yang menyenangkan dan bagus untuk saya teruskan sebagai mahasiswa IT. 
+                            saat ini saya ingin mengembangkan skill saya di bidang IT dengan mengguanakan html dan tailwind</p>
+                    </div>
+                    <div class="p-5 bg-white rounded-lg border border-stone-200">
+                        <h3 class="text-lg font-bold text-teal-700 mb-2">Admin e-commerce</h3>
+                        <p class="text-stone-600 text-sm">selain jual jasa poster saya juga dulu pernah berinteraksi dengan banyak costormer yang membuat saya sedikit 
+                            kesulitan mengatur waktu dan harus mengatur membuat poster dan membalas pesan costomer</p>
+                    </div>
+                    <div class="p-5 bg-white rounded-lg border border-stone-200">
+                        <h3 class="text-lg font-bold text-teal-700 mb-2">Bahasa English</h3>
+                        <p class="text-stone-600 text-sm">saya ingin fokus belajar bahsa inggris agar bisa berinteraksi dengan costomer asing. semasa aku kuliah aku cukup menyukai bahasa inggris karena bagi saya belajr bahasa asing adalah hal yang menyenangkan </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-stone-800 text-stone-300 py-6 mt-auto">
+        <div class="max-w-5xl mx-auto px-4 text-center text-sm">
+            <p>&copy; 2026 Frenk. Dibuat dengan usaha sendiri.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
